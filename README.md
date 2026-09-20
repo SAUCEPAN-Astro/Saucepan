@@ -57,7 +57,7 @@ task = client.add_task(
 ```
 
 # Contact 
-**Discord:** https://discord.gg/Z4cJxczXBq 
+**Discord:** https://discord.gg/Z4cJxczXBq <br>
 
 **Email**: [Email Me (alias)](mailto:saucepan.headscarf744@slmail.me)
 
