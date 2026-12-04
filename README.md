@@ -1,6 +1,9 @@
 # SAUCEPAN
 Small-Aperture distribUted Compute-Enabled Public Astronomy Network. 
 
+As the codebase stands today, it is horribly unusable, its massive, bloated and reinvents the wheel far to many times. Magic numbers are scattered all over the place, and its just plain bad. 
+A rewrite is queued, given that a use case for a project of this nature can be found. 
+
 Saucepan is designed to let researchers access a toolkit to access a network of free **volunteer** small aperture telescopes. It is inspired by projects like Folding@Home and BOINC and focuses purely on providing a very open interface, allowing researchers to tailor the specifics to their work.   <br>
 Automated task assignment at high speeds and matching. configurable scientific and telescope constraints for tasks allowing selection by aperture, filters, FWHM/seeing, resolution, field of view, exposure limits, altitude/horizon safety, quality tier, site geography, cohort similarity, and scarcity-aware selection.<br>
 Multiple science products: per-frame results, time-binned products, or stacked images. <br>
@@ -21,7 +24,7 @@ Ability to maintain private distributed telescope fleet by research groups* <br>
 
 # Parked project
 
-**Code to be rewritten by hand (no ai agents to be used in rewrite) to ensure higher quality**
+**codebase requires a significant rewrite, with lower AI agent involvement to ensure higher quality**
 
 I am a highschool student, and do not have the skillset, time or resources to fully realize this project, and hence this project remains parked. If anyone is interested in forking the project/ working on/with this project please do reach out to me, I would love to be in the loop as to where this project goes. https://discord.gg/Z4cJxczXBq 
 
